@@ -1,0 +1,16 @@
+[package]
+name = "generational-slab"
+version = "0.1.0"
+edition = "2021"
+description = "A map that hands out its own keys, proven with Verus"
+license = "MIT"
+publish = false
+
+[dependencies]
+vstd = "=0.0.0-2026-12-20-0236"
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = ["cfg(verus_keep_ghost)"] }
+
+[package.metadata.verus]
+verify = true
