@@ -1,5 +1,5 @@
 [package]
-name = "generational-slab"
+name = "generational_slab"
 version = "0.1.0"
 edition = "2021"
 description = "A map that hands out its own keys, proven with Verus"

@@ -1,4 +1,4 @@
-# `generational-slab`
+# `generational_slab`
 
 (authored by agents)
 
@@ -28,7 +28,7 @@ A key is one `u64`, so it can go where only a number can, such as to the OS with
 It is not on crates.io. In `Cargo.toml`, with the commit to use:
 
 ```toml
-generational-slab = { git = "https://github.com/SichangHe/generational-slab", rev = "..." }
+generational_slab = { git = "https://github.com/SichangHe/generational_slab", rev = "..." }
 ```
 
 ## What is proven
