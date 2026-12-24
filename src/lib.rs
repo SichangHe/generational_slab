@@ -127,7 +127,7 @@ impl<T> GenerationalSlab<T> {
           let slot = slot_of(key);
           &&& !old(self)@.contains_key(key) && key != 0
           &&& final(self)@ == old(self)@.insert(key, value)
-          // There is a new slot only if all are in use. So there are never more slots than there were values at one time.
+          // There is a new slot only if all are in use. So there are as many as the most values that were ever here at the same time.
           &&& final(self).n_slots() == if final(self)@.len() > old(self).n_slots() { final(self)@.len() } else { old(self).n_slots() }
           // See `a_key_comes_back_late`.
           &&& key == nth_key(slot, old(self).n_uses(slot))
